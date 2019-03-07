@@ -1,0 +1,3 @@
+I am one of the three systems analyst/coordinator within the group. I will be responsible for system modelling for the film review website. I will also be creating diagrams for the system which the developers will be able to follow and input. An Entity Relationship Diagram has already been created so I will follow this up with creating a use case diagram as a next step for the website.
+
+Without me being able to produce diagrams the developers won't have a clear idea of what classes and properties needs to included. I will be checking and discussing with the developers if the classes are being inputted and cleaning up any code regarding this if required.
