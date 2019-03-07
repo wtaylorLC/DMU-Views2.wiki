@@ -1,1 +1,1 @@
-Welcome to the DMU-Views2 wiki!
+This is the home page for DMU Views, a Film Review Website we are building!
