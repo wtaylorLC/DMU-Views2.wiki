@@ -25,6 +25,7 @@ Any documentations produced are provided below the name of the documenter.
 **Alastair Rees - Developer**
 
 **Akin Akinola - Developer**
+
 [ERD and Class Diagram.pdf](https://github.com/wtaylorLC/DMU-Views2/files/3074849/ERD.and.Class.Diagram.pdf)
 
 
