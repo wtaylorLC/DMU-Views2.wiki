@@ -6,6 +6,11 @@ Abdul Sharif - System Analyst
 [DMUViews Storyboard.pdf](https://github.com/wtaylorLC/DMU-Views2/files/3073886/DMUViews.Storyboard.pdf) 
 
 Anish Gurung - System Analyst
+[Event Table Movie Review.pdf](https://github.com/wtaylorLC/DMU-Views2/files/3074618/Event.Table.Movie.Review.pdf)
+[DMU Views Use case  Descriptions.pdf](https://github.com/wtaylorLC/DMU-Views2/files/3074619/DMU.Views.Use.case.Descriptions.pdf)
+[Use Case Diagram.pdf](https://github.com/wtaylorLC/DMU-Views2/files/3074622/Use.Case.Diagram.pdf)
+[Happy Paths and Sad Paths.pdf](https://github.com/wtaylorLC/DMU-Views2/files/3074624/Happy.Paths.and.Sad.Paths.pdf)
+[Movie Review Test Plan.pdf](https://github.com/wtaylorLC/DMU-Views2/files/3074631/Movie.Review.Test.Plan.pdf)
 
 Alastair Rees - Developer
 
