@@ -10,7 +10,7 @@ Anish Gurung - System Analyst
 Alastair Rees - Developer
 
 Akin Akinola - Developer
-
+[ERD and Class Diagram.pdf](https://github.com/wtaylorLC/DMU-Views2/files/3074081/ERD.and.Class.Diagram.pdf)
 
 
 Mohammed Khan - System Analyst
