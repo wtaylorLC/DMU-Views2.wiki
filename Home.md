@@ -6,7 +6,7 @@ Abdul Sharif - System Analyst
 
 Anish Gurung - System Analyst
 
-Ish Khan - System Analyst
+Mohammed Khan - System Analyst
 
 Alastair Rees - Developer
 
